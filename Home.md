@@ -16,7 +16,7 @@
 
 #### 1. 소개
 - [주제](https://github.com/OSS2023UY/2023osstest/wiki/_new)
-- [기능]
+- [기능](https://github.com/OSS2023UY/2023osstest/wiki/_new)
 - [역할]
 
 ### Who Are We
