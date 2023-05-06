@@ -15,7 +15,7 @@
 #### 0. [Home]
 
 #### 1. 소개
-- [주제](https://github.com/OSS2023UY/2023osstest/wiki/_new)
+- [주제](https://github.com/OSS2023UY/2023osstest/wiki/%EC%A3%BC%EC%A0%9C)
 - [기능](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B8%B0%EB%8A%A5)
 - [역할]
 
