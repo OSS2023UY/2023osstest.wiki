@@ -1,0 +1,25 @@
+<div style="text-align: center;">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=c2e9fb&height=300&section=header&text=UY%20team&fontSize=90&animation=fadeIn&fontAlignY=38&desc=OSS%20Mini%20project&descAlignY=51&descAlign=62" />
+  <!-- <p>
+    <a href="https://github.com/kyechan99/capsule-render/labels/Idea">
+      <img src="https://img.shields.io/badge/IDEA%20ISSUE%20-%23F7DF1E.svg?&style=for-the-badge&&logoColor=white"/>
+    </a>
+    <a href="#demo">
+      <img src="https://img.shields.io/badge/DEMO%20-%234FC08D.svg?&style=for-the-badge&&logoColor=white"/>
+    </a>
+  </p> -->
+</div>
+
+### 목차
+
+#### 0. [Home]
+
+#### 1. 소개
+- [주제]
+- [기능]
+- [역할]
+
+### Who Are We
+1. 우지윤
+2. 유현석
+
