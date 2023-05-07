@@ -12,7 +12,7 @@
 
 ### 목차
 
-#### 0. [Home]
+#### 0. [Home](https://github.com/OSS2023UY/2023osstest/wiki)
 
 #### 1. 소개
 - [주제](https://github.com/OSS2023UY/2023osstest/wiki/%EC%A3%BC%EC%A0%9C)
