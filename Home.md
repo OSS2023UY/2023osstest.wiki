@@ -1,5 +1,6 @@
 <div style="text-align: center;">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=c2e9fb&height=300&section=header&text=UY%20team&fontSize=90&animation=fadeIn&fontAlignY=38&desc=OSS%20Mini%20project&descAlignY=51&descAlign=62" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=c2e9fb&height=300&section=header&text=%20&fontSize=90&animation=fadeIn&fontAlignY=38&desc=OSS%20Mini%20project&descAlignY=51&descAlign=62&fontColor=FFFFFF&descColor=FFFFFF" />
+  <h1 style="color:#FFFFFF;">UY Team</h1>
   
   <!-- <p>
     <a href="https://github.com/kyechan99/capsule-render/labels/Idea">
