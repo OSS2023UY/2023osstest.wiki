@@ -23,6 +23,6 @@
 - [역할](https://github.com/OSS2023UY/2023osstest/wiki/%EC%97%AD%ED%95%A0)
 
 # Who Are We
-1. 우지윤 [Github 프로필](https://github.com/ujiyun)
-2. 유현석
+1. 우지윤 [지윤's Github](https://github.com/ujiyun)
+2. 유현석 [현석's Github](https://github.com/HSKYOO)
 
