@@ -22,6 +22,10 @@
 - [기능](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B8%B0%EB%8A%A5)
 - [역할](https://github.com/OSS2023UY/2023osstest/wiki/%EC%97%AD%ED%95%A0)
 
+### 2. 협업
+- [개발일지]
+- [협업_컨벤션]
+
 # Who Are We
 1. 우지윤 [지윤's Github](https://github.com/ujiyun)
 2. 유현석 [현석's Github](https://github.com/HSKYOO)
