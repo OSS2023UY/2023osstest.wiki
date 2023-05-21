@@ -13,16 +13,16 @@
   </p> -->
 </div>
 
-## 목차
+# 목차
 
-#### 0. [Home](https://github.com/OSS2023UY/2023osstest/wiki)
+### 0. [Home](https://github.com/OSS2023UY/2023osstest/wiki)
 
-#### 1. 소개
+### 1. 소개
 - [주제](https://github.com/OSS2023UY/2023osstest/wiki/%EC%A3%BC%EC%A0%9C)
 - [기능](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B8%B0%EB%8A%A5)
 - [역할](https://github.com/OSS2023UY/2023osstest/wiki/%EC%97%AD%ED%95%A0)
 
-### Who Are We
+# Who Are We
 1. 우지윤
 2. 유현석
 
