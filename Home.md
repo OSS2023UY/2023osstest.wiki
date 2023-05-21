@@ -15,16 +15,17 @@
 
 # 목차
 
-### 0. [Home](https://github.com/OSS2023UY/2023osstest/wiki)
+## 0. [Home](https://github.com/OSS2023UY/2023osstest/wiki)
 
-### 1. 소개
+## 1. 소개
 - [주제](https://github.com/OSS2023UY/2023osstest/wiki/%EC%A3%BC%EC%A0%9C)
 - [기능](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B8%B0%EB%8A%A5)
 - [역할](https://github.com/OSS2023UY/2023osstest/wiki/%EC%97%AD%ED%95%A0)
 
-### 2. 협업
+## 2. 협업
 - [개발일지](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [협업_컨벤션](https://github.com/OSS2023UY/2023osstest/wiki/%ED%98%91%EC%97%85_%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [프로젝트_참여자](https://github.com/TeamProject-2022OSS/miniProject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 # Who Are We
 1. 우지윤 [지윤's Github](https://github.com/ujiyun)
