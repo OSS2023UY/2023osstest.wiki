@@ -1,6 +1,6 @@
 <div style="text-align: center;">
    <div style="text-align: center;">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=c2e9fb&height=300&section=header&text=UY%20team&fontSize=90&animation=fadeIn&fontAlignY=38&desc=OSS%20Mini%20project&descAlignY=51&descAlign=62&fontColor=DCDCDC&descColor=E6E6FA" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3CB371&height=300&section=header&text=UY%20team&fontSize=90&animation=fadeIn&fontAlignY=38&desc=OSS%20Mini%20project&descAlignY=51&descAlign=62&fontColor=FFFFFF&descColor=E6E6FA" />
 
   
   <!-- <p>
