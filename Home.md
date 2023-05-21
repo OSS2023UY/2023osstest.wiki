@@ -28,6 +28,6 @@
 - [프로젝트_참여자](https://github.com/OSS2023UY/2023osstest/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 # Who Are We
-1. 우지윤 [지윤's Github](https://github.com/ujiyun)
-2. 유현석 [현석's Github](https://github.com/HSKYOO)
+1. 우지윤
+2. 유현석
 
