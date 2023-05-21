@@ -23,7 +23,7 @@
 - [역할](https://github.com/OSS2023UY/2023osstest/wiki/%EC%97%AD%ED%95%A0)
 
 ### 2. 협업
-- [개발일지]
+- [개발일지](https://github.com/OSS2023UY/2023osstest/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [협업_컨벤션]
 
 # Who Are We
